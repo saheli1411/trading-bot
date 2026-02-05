@@ -1,0 +1,341 @@
+2026-02-05 00:49:28,727 | INFO | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-05 00:49:31,235 | ERROR | __main__ | Order failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 370, in _handle_response
+    return response.json()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 26, in main
+    response = place_trade(
+        client,
+    ...<4 lines>...
+        args.price
+    )
+  File "C:\Users\ACER\trading_bot\bot\orders.py", line 17, in place_trade
+    return client.place_order(**order_params)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\bot\client.py", line 21, in place_order
+    response = self.client.futures_create_order(**kwargs)
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 6504, in futures_create_order
+    return self._request_futures_api('post', 'order', True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 383, in _request_futures_api
+    return self._request(method, uri, signed, True, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 359, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 372, in _handle_response
+    raise BinanceRequestException('Invalid Response: %s' % response.text)
+binance.exceptions.BinanceRequestException: BinanceRequestException: Invalid Response: 
+2026-02-05 00:50:22,837 | INFO | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 30000.0, 'timeInForce': 'GTC'}
+2026-02-05 00:50:25,172 | ERROR | __main__ | Order failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\requests\models.py", line 976, in json
+    return complexjson.loads(self.text, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Python314\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 370, in _handle_response
+    return response.json()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\requests\models.py", line 980, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 26, in main
+    response = place_trade(
+        client,
+    ...<4 lines>...
+        args.price
+    )
+  File "C:\Users\ACER\trading_bot\bot\orders.py", line 17, in place_trade
+    return client.place_order(**order_params)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\bot\client.py", line 21, in place_order
+    response = self.client.futures_create_order(**kwargs)
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 6504, in futures_create_order
+    return self._request_futures_api('post', 'order', True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 383, in _request_futures_api
+    return self._request(method, uri, signed, True, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 359, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 372, in _handle_response
+    raise BinanceRequestException('Invalid Response: %s' % response.text)
+binance.exceptions.BinanceRequestException: BinanceRequestException: Invalid Response: 
+2026-02-05 10:19:21,025 | ERROR | __main__ | Order failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 21, in main
+    client = BinanceFuturesClient()
+  File "C:\Users\ACER\trading_bot\bot\client.py", line 22, in __init__
+    self.client.futures_change_leverage(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        symbol="BTCUSDT",
+        ^^^^^^^^^^^^^^^^^
+        leverage=1
+        ^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 6590, in futures_change_leverage
+    return self._request_futures_api('post', 'leverage', True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 383, in _request_futures_api
+    return self._request(method, uri, signed, True, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 359, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 368, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+2026-02-05 10:37:38,618 | ERROR | __main__ | Order failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 26, in main
+    response = place_trade(
+        client,
+    ...<4 lines>...
+        args.price
+    )
+  File "C:\Users\ACER\trading_bot\bot\orders.py", line 17, in place_trade
+    return client.place_order(**order_params)
+           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'BinanceFuturesClient' object has no attribute 'place_order'
+2026-02-05 10:44:05,115 | ERROR | __main__ | Order failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 26, in main
+    response = place_trade(
+        client,
+    ...<4 lines>...
+        args.price
+    )
+  File "C:\Users\ACER\trading_bot\bot\orders.py", line 13, in place_trade
+    return client.create_order(**order_params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\bot\client.py", line 13, in create_order
+    return self.client.futures_create_order(**params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 6504, in futures_create_order
+    return self._request_futures_api('post', 'order', True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 383, in _request_futures_api
+    return self._request(method, uri, signed, True, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 356, in _request
+    kwargs = self._get_request_kwargs(method, signed, force_params, **kwargs)
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 313, in _get_request_kwargs
+    kwargs['data']['signature'] = self._generate_signature(kwargs['data'])
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 268, in _generate_signature
+    return sig_func(query_string)
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 259, in _hmac_signature
+    assert self.API_SECRET, "API Secret required for private endpoints"
+           ^^^^^^^^^^^^^^^
+AssertionError: API Secret required for private endpoints
+2026-02-05 11:00:18,656 | ERROR | __main__ | Order failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 26, in main
+    response = place_trade(
+        client,
+    ...<4 lines>...
+        args.price
+    )
+  File "C:\Users\ACER\trading_bot\bot\orders.py", line 13, in place_trade
+    return client.create_order(**order_params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\bot\client.py", line 23, in create_order
+    return self.client.futures_create_order(**params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 6504, in futures_create_order
+    return self._request_futures_api('post', 'order', True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 383, in _request_futures_api
+    return self._request(method, uri, signed, True, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 359, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 368, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-4024): Limit price can't be lower than 66924.65.
+2026-02-05 11:00:32,475 | ERROR | __main__ | Order failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 26, in main
+    response = place_trade(
+        client,
+    ...<4 lines>...
+        args.price
+    )
+  File "C:\Users\ACER\trading_bot\bot\orders.py", line 13, in place_trade
+    return client.create_order(**order_params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\bot\client.py", line 23, in create_order
+    return self.client.futures_create_order(**params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 6504, in futures_create_order
+    return self._request_futures_api('post', 'order', True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 383, in _request_futures_api
+    return self._request(method, uri, signed, True, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 359, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 368, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-4024): Limit price can't be lower than 66998.37.
+2026-02-05 11:19:19,613 | ERROR | __main__ | Order placement failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 28, in main
+    response = place_trade(
+        client=client,
+    ...<4 lines>...
+        price=args.price
+    )
+  File "C:\Users\ACER\trading_bot\bot\orders.py", line 13, in place_trade
+    return client.create_order(**order_params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\bot\client.py", line 23, in create_order
+    return self.client.futures_create_order(**params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 6504, in futures_create_order
+    return self._request_futures_api('post', 'order', True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 383, in _request_futures_api
+    return self._request(method, uri, signed, True, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 359, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 368, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-05 11:19:34,616 | ERROR | __main__ | Order placement failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 28, in main
+    response = place_trade(
+        client=client,
+    ...<4 lines>...
+        price=args.price
+    )
+  File "C:\Users\ACER\trading_bot\bot\orders.py", line 13, in place_trade
+    return client.create_order(**order_params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\bot\client.py", line 23, in create_order
+    return self.client.futures_create_order(**params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 6504, in futures_create_order
+    return self._request_futures_api('post', 'order', True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 383, in _request_futures_api
+    return self._request(method, uri, signed, True, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 359, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\binance\client.py", line 368, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1106): Parameter 'timeinforce' sent when not required.
+2026-02-05 19:49:53,384 | ERROR | cli | Order failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 38, in main
+    raise RuntimeError("API credentials not set in environment variables")
+RuntimeError: API credentials not set in environment variables
+2026-02-05 19:56:08,324 | ERROR | cli | Order failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 38, in main
+    raise RuntimeError("API credentials not set in environment variables")
+RuntimeError: API credentials not set in environment variables
+2026-02-05 20:01:10,557 | INFO | cli | Placing order: BTCUSDT BUY MARKET qty=0.001 price=None
+2026-02-05 20:01:10,560 | INFO | bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1770301870558, 'signature': '1014d1f5b18e59072b41e147dbea66a3d901818105efa03d3fcbf20e398c8d05'}
+2026-02-05 20:01:12,207 | INFO | bot.client | Response [400]: {"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-02-05 20:01:12,208 | ERROR | cli | Order failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 46, in main
+    response = place_order(
+        client,
+    ...<4 lines>...
+        price=args.price,
+    )
+  File "C:\Users\ACER\trading_bot\bot\orders.py", line 25, in place_order
+    return client.post("/fapi/v1/order", params)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\bot\client.py", line 38, in post
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1770301870558&signature=1014d1f5b18e59072b41e147dbea66a3d901818105efa03d3fcbf20e398c8d05
+2026-02-05 20:02:52,850 | INFO | cli | Placing order: BTCUSDT BUY MARKET qty=0.002 price=None
+2026-02-05 20:02:52,851 | INFO | bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002, 'timestamp': 1770301972851, 'signature': 'dbba16dd3ffe67fa1852067eec5a1989c7686e8b9476a1b8eb56879ad0d4a581'}
+2026-02-05 20:02:54,368 | INFO | bot.client | Response [200]: {"orderId":12128090899,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"ujNFoxYA4hC9KuQbE6MAgP","price":"0.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1770301974404}
+2026-02-05 20:03:30,677 | INFO | cli | Placing order: BTCUSDT SELL LIMIT qty=0.002 price=60000.0
+2026-02-05 20:03:30,678 | INFO | bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 60000.0, 'timeInForce': 'GTC', 'timestamp': 1770302010678, 'signature': '8c461cb83cc43c700233281913f49c9bc6b31318324f5032e0d7822a40aca2e0'}
+2026-02-05 20:03:32,062 | INFO | bot.client | Response [400]: {"code":-4024,"msg":"Limit price can't be lower than 66902.64."}
+2026-02-05 20:03:32,063 | ERROR | cli | Order failed
+Traceback (most recent call last):
+  File "C:\Users\ACER\trading_bot\cli.py", line 46, in main
+    response = place_order(
+        client,
+    ...<4 lines>...
+        price=args.price,
+    )
+  File "C:\Users\ACER\trading_bot\bot\orders.py", line 25, in place_order
+    return client.post("/fapi/v1/order", params)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ACER\trading_bot\bot\client.py", line 38, in post
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ACER\trading_bot\venv\Lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.002&price=60000.0&timeInForce=GTC&timestamp=1770302010678&signature=8c461cb83cc43c700233281913f49c9bc6b31318324f5032e0d7822a40aca2e0
+2026-02-05 20:05:05,457 | INFO | cli | Placing order: BTCUSDT SELL LIMIT qty=0.002 price=67000.0
+2026-02-05 20:05:05,457 | INFO | bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 67000.0, 'timeInForce': 'GTC', 'timestamp': 1770302105457, 'signature': 'cd4ab3a0ee1f0523cfc37d638c082cdca2fd36e0c8d6b11d879549310db18653'}
+2026-02-05 20:05:08,255 | INFO | bot.client | Response [200]: {"orderId":12128115231,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"Fkn5SXJZ1hsUfy2Bd7DrVW","price":"67000.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1770302108376}
+2026-02-05 20:05:38,278 | INFO | cli | Placing order: BTCUSDT BUY LIMIT qty=0.002 price=60000.0
+2026-02-05 20:05:38,278 | INFO | bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.002, 'price': 60000.0, 'timeInForce': 'GTC', 'timestamp': 1770302138278, 'signature': '0b343ea647ab1f1aa8fd7fb23b39e84eaf8cc9f8697212a074a170124e14d834'}
+2026-02-05 20:05:39,617 | INFO | bot.client | Response [200]: {"orderId":12128120161,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"vvcBIXFG8d8uYoayzd1kKk","price":"60000.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1770302139753}
+2026-02-05 20:06:01,845 | INFO | cli | Placing order: BTCUSDT BUY MARKET qty=0.002 price=None
+2026-02-05 20:06:01,846 | INFO | bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002, 'timestamp': 1770302161846, 'signature': '7227325647b3c0846cd6a2926d6ff3410b466a55947742fdca61b628e8fff66a'}
+2026-02-05 20:06:03,219 | INFO | bot.client | Response [200]: {"orderId":12128124997,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"ib4D3jHFZpLlN3VOQ9e5Ln","price":"0.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1770302163316}
+2026-02-05 20:06:17,096 | INFO | cli | Placing order: BTCUSDT SELL LIMIT qty=0.002 price=67000.0
+2026-02-05 20:06:17,097 | INFO | bot.client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 67000.0, 'timeInForce': 'GTC', 'timestamp': 1770302177096, 'signature': 'c2f9a48b9123510ad9aa430bfb8ccf39aca65de8d24b3d7777cd60a8009c9d0d'}
+2026-02-05 20:06:18,468 | INFO | bot.client | Response [200]: {"orderId":12128129650,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"YUxwaDrVR2ARTvpWDLl1sQ","price":"67000.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1770302178598}
